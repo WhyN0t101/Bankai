@@ -34,8 +34,8 @@ Each is a subcommand or menu entry in `CLI/src/`:
 
 ## Requirements
 
-- **Rust** (stable, edition 2021) and Cargo — for the CLI
-- **Python 3** with **Flask** — for `Server/server.py`
+- **Rust** (stable, edition 2021) and Cargo - for the CLI
+- **Python 3** with **Flask** - for `Server/server.py`
 - **Windows** for the DLL-hijacking and keylogger tools (the CLI depends on `winapi`); the keylogger's Linux path uses `evdev`
 
 ## Build and run
@@ -78,11 +78,11 @@ Listens on `0.0.0.0:9999`. Run it only inside an isolated lab.
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0 - see [LICENSE](LICENSE).
 
 ## References
 
 - [Wireshark documentation](https://www.wireshark.org/docs/)
-- Reverse shells — <https://www.imperva.com/learn/application-security/reverse-shell/>
-- Rust for malware development — <https://github.com/Whitecat18/Rust-for-Malware-Development>
-- Black Hat Rust — <https://github.com/skerkour/black-hat-rust>
+- Reverse shells - <https://www.imperva.com/learn/application-security/reverse-shell/>
+- Rust for malware development - <https://github.com/Whitecat18/Rust-for-Malware-Development>
+- Black Hat Rust - <https://github.com/skerkour/black-hat-rust>
